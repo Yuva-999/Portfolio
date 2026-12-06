@@ -1,0 +1,63 @@
+[
+  {
+    "id": "activation",
+    "company": "Hilco Vision",
+    "sector": "Clinical software",
+    "title": "Smart System activation",
+    "summary": "A clinic enters a product code and installation date. One workflow validates the request, generates a registration code and accounts for the license.",
+    "tags": [
+      "C# / .NET 8",
+      "React + Razor",
+      "EF Core",
+      "SQL Server",
+      "Hangfire",
+      "Adobe Commerce",
+      "Dynamics 365"
+    ],
+    "role": "Full Stack Developer",
+    "date": "Feb 2025 \u2013 Oct 2026",
+    "problem": "Clinics relied on manually generated registration codes. Distributors and administrators also needed different levels of access to license inventory.",
+    "implementation": "I built the activation flow across React and Razor screens, ASP.NET Core endpoints and an EF Core data layer. Role checks protect administrative actions. A database transaction keeps code generation and license consumption together when requests overlap. Added Hangfire background processes and Adobe Commerce order workflows; supported Dynamics 365 and third-party integrations.",
+    "result": "Clinics can complete registration through the portal. Administrators can trace an activation through the audit log."
+  },
+  {
+    "id": "supply",
+    "company": "Merck",
+    "sector": "Enterprise integration",
+    "title": "Supply chain data pipelines",
+    "summary": "Faster batch processing and more responsive applications for the teams using operational supply chain data.",
+    "tags": [
+      ".NET Core",
+      "SSIS",
+      "Azure Functions",
+      "Angular",
+      "Dynamics 365 F&O",
+      "EDI X12",
+      "OData"
+    ],
+    "role": "Full Stack .NET Developer",
+    "date": "Oct 2022 \u2013 Jan 2025",
+    "problem": "Operational reports depended on data moving across enterprise systems. Slow batch processing delayed the point at which teams could use that data.",
+    "implementation": "I built and optimized SSIS transformations and .NET services, validated source-to-target mappings, and used SQL Server and Power BI to reconcile results. Azure Functions and Logic Apps connected enterprise APIs and cloud workflows. Integrated Dynamics 365 F&O through OData and EDI X12 over SFTP; built Angular 14 dashboards with RxJS and NgRx.",
+    "result": "Resume-reported outcomes: 35% improved data-processing efficiency, 20% improved responsiveness and near-real-time partner event exchange."
+  },
+  {
+    "id": "crm",
+    "company": "Reliance Capital",
+    "sector": "Financial services",
+    "title": "Customer relationship workflows",
+    "summary": "Customer records and downstream financial applications connected through validated APIs and asynchronous messaging.",
+    "tags": [
+      "ASP.NET MVC",
+      "SQL Server",
+      "RabbitMQ",
+      "Dynamics 365 CE",
+      "SOAP"
+    ],
+    "role": "Software Developer",
+    "date": "Sep 2019 \u2013 Dec 2021",
+    "problem": "CRM updates had to reach downstream financial applications while keeping operational reports accurate.",
+    "implementation": "I developed CRM interfaces, REST endpoints and SQL data-access components. RabbitMQ handled asynchronous updates. I validated data transformations and regression-tested fixes across the connected applications. Integrated Dynamics 365 Customer Engagement and scheduled flat-file imports with validation and retry logging.",
+    "result": "Resume-reported outcomes: 30% improved performance, 40% reduced processing latency and 25% improved reporting accuracy."
+  }
+]

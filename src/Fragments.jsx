@@ -1,0 +1,4 @@
+import {useEffect} from 'react';
+// Actual tiled reconstruction of the portrait, plus geometric chapter transitions.
+export function useFragments(paused){useEffect(()=>{if(paused)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)');if(reduced.matches)return;const clean=[];const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('assembled');observer.unobserve(e.target)}}},{threshold:.12});document.querySelectorAll('.content > section, footer').forEach((el,i)=>{el.dataset.reveal=String(i%4);el.classList.add('fragment-chapter');observer.observe(el);clean.push(()=>{el.classList.remove('fragment-chapter','assembled');delete el.dataset.reveal})});return()=>{observer.disconnect();clean.forEach(f=>f())}},[paused])}
+export function portraitTiles(){return Array.from({length:48},(_,i)=>({i,x:i%8,y:Math.floor(i/8),dx:((i*37)%211)-105,dy:((i*53)%241)-120,rot:((i*29)%130)-65}))}
